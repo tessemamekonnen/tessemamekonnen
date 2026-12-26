@@ -10,5 +10,7 @@ window.PORTFOLIO = {
     { title: "Python Data Cleaning Pipeline", category: "DATA ENGINEERING", description: "Designed a repeatable workflow to handle missing values, standardize fields, and validate datasets for downstream analysis.", tools: ["Python", "Pandas", "Jupyter"], repo: "https://github.com/tessemamekonnen/PYHTON_DATA_CLEANING_PIPLINE" },
     { title: "Customer Behavior Exploration", category: "EXPLORATORY ANALYSIS", description: "Explored customer segments and purchasing patterns using queries, visualizations, and summary statistics.", tools: ["SQL", "Python", "Matplotlib"], repo: "https://github.com/tessemamekonnen/Customer-Analysis" },
     { title: "Financial KPI Dashboard", category: "REPORTING & DASHBOARDS", description: "Created a dashboard concept for monitoring financial performance, comparing periods, and surfacing business trends.", tools: ["Excel", "Power BI", "DAX"], repo: "https://github.com/tessemamekonnen/KPI_Dashboard" }
+    { title: "Freelance Data Analytics", category: "FREELANCING", description: "Available for freelance work in data cleaning, SQL and Python analysis, Excel reporting, and Power BI dashboards.", tools: ["SQL", "Python", "Excel", "Power BI"], repo: "#contact", linkLabel: "Get in touch ↗" }
+  ]
   ]
 };
