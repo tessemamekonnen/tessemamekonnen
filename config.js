@@ -12,5 +12,4 @@ window.PORTFOLIO = {
     { title: "Financial KPI Dashboard", category: "REPORTING & DASHBOARDS", description: "Created a dashboard concept for monitoring financial performance, comparing periods, and surfacing business trends.", tools: ["Excel", "Power BI", "DAX"], repo: "https://github.com/tessemamekonnen/KPI_Dashboard" }
     { title: "Freelance Data Analytics", category: "FREELANCING", description: "Available for freelance work in data cleaning, SQL and Python analysis, Excel reporting, and Power BI dashboards.", tools: ["SQL", "Python", "Excel", "Power BI"], repo: "#contact", linkLabel: "Get in touch ↗" }
   ]
-  ]
 };
